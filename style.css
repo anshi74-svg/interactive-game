@@ -1,0 +1,14 @@
+body{
+    text-align:center;
+    font-family:Arial;
+    margin-top:100px;
+}
+
+input,button{
+    padding:10px;
+    margin:10px;
+}
+
+#message{
+    font-size:20px;
+}
